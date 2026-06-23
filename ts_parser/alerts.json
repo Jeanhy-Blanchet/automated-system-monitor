@@ -1,0 +1,8 @@
+[
+  {
+    "timestamp": "2026-06-21 21:22:43",
+    "level": "WARNING",
+    "message": "High Disk Usage at 63%",
+    "diskUsagePercentage": 63
+  }
+]
